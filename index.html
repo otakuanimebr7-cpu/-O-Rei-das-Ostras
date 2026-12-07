@@ -1,266 +1,192 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07182e">
-<title>O Rei das Ostras | Loja Oficial</title>
+<title>Rei das Ostras | Sabor do Mar</title>
 
 <style>
 :root{
   --navy:#07182e;
-  --navy2:#0c2542;
-  --gold:#d9ad4b;
-  --gold2:#f5d78a;
+  --navy2:#102b49;
+  --gold:#e5bb60;
   --white:#fff;
-  --bg:#f4f6f9;
-  --text:#172337;
-  --muted:#758197;
+  --muted:#b9c7d7;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--bg);
-  color:var(--text);
+  background:var(--navy);
+  color:var(--white);
+  font-family:Arial,sans-serif;
 }
 header{
-  background:var(--navy);
-  color:white;
-  padding:18px 16px 24px;
-  border-bottom:3px solid var(--gold);
+  text-align:center;
+  padding:28px 15px;
+  background:linear-gradient(135deg,#07182e,#153b60);
+  border-bottom:2px solid var(--gold);
 }
-.top{
-  max-width:1100px;
-  margin:auto;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+.logo{font-size:43px}
+header h1{
+  color:var(--gold);
+  font-size:30px;
+  letter-spacing:2px;
+  margin:8px 0;
 }
-.logo{display:flex;align-items:center;gap:10px}
-.logo-icon{font-size:35px}
-.logo h1{
-  font-size:19px;
-  color:var(--gold2);
-  letter-spacing:1px;
-}
-.logo small{
-  display:block;
-  font-size:10px;
-  color:#dce5ef;
-  margin-top:4px;
+header p{
+  color:#d9e5f1;
+  font-size:13px;
   letter-spacing:2px;
 }
-.cart-top{
-  background:var(--gold);
-  color:var(--navy);
-  border:0;
-  padding:11px 15px;
-  border-radius:10px;
-  font-weight:bold;
-  cursor:pointer;
-}
 .hero{
-  max-width:1100px;
-  margin:28px auto 0;
+  min-height:260px;
+  padding:55px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
   text-align:center;
-  padding:35px 12px;
-  background:linear-gradient(135deg,#0c2542,#07182e);
-  border:1px solid #344b62;
-  border-radius:17px;
-}
-.hero .tag{
-  color:var(--gold2);
-  font-size:11px;
-  letter-spacing:3px;
-  margin-bottom:13px;
+  background:
+  linear-gradient(#06142699,#061426ee),
+  url('https://images.unsplash.com/photo-1504669221159-56caf7b9f3c2?auto=format&fit=crop&w=1200&q=85') center/cover;
 }
 .hero h2{
-  font-size:32px;
-  color:white;
-  margin-bottom:12px;
+  font-size:30px;
+  color:var(--gold);
+  margin-bottom:13px;
 }
 .hero p{
-  color:#d5dfeb;
+  max-width:350px;
   line-height:1.6;
-  font-size:14px;
+  color:#fff;
 }
-.hero strong{color:var(--gold2)}
-main{
-  max-width:1100px;
-  margin:30px auto;
-  padding:0 14px 100px;
+.services{
+  padding:25px 15px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
 }
-.section-title{text-align:center;margin-bottom:23px}
-.section-title h2{color:var(--navy);font-size:24px}
-.section-title p{color:var(--muted);font-size:13px;margin-top:7px}
+.service{
+  background:var(--navy2);
+  border:1px solid var(--gold);
+  border-radius:12px;
+  padding:22px 10px;
+  text-align:center;
+}
+.service span{font-size:30px}
+.service h3{
+  color:var(--gold);
+  margin-top:10px;
+  font-size:15px;
+}
+.service p{
+  color:var(--muted);
+  font-size:11px;
+  margin-top:6px;
+}
+.section{padding:20px 15px 30px}
+.section-title{
+  text-align:center;
+  color:var(--gold);
+  font-size:24px;
+  margin-bottom:8px;
+}
+.section-subtitle{
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:23px;
+}
 .products{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
 }
 .product{
-  background:white;
-  border-radius:15px;
+  background:var(--navy2);
+  border:1px solid #284563;
+  border-radius:13px;
   overflow:hidden;
-  box-shadow:0 4px 16px #14243a12;
-  border:1px solid #e7eaf0;
 }
 .product img{
   width:100%;
-  height:180px;
+  height:145px;
   object-fit:cover;
-  background:#dce3eb;
+  display:block;
 }
-.product-info{padding:16px}
-.product h3{color:var(--navy);font-size:19px;margin-bottom:7px}
+.product-info{padding:13px}
+.product h3{
+  color:var(--gold);
+  font-size:16px;
+  margin-bottom:7px;
+}
 .product p{
   color:var(--muted);
   font-size:12px;
   line-height:1.5;
-  min-height:36px;
 }
-.price{
-  color:#a8791e;
-  font-weight:bold;
-  font-size:22px;
-  margin:12px 0;
-}
-.price small{font-size:11px;color:var(--muted);font-weight:normal}
-.add{
-  width:100%;
-  background:var(--navy);
-  color:white;
-  border:0;
-  padding:12px;
-  border-radius:9px;
-  font-weight:bold;
-  cursor:pointer;
+.empty{
+  grid-column:1/-1;
+  text-align:center;
+  padding:30px 15px;
+  color:var(--muted);
+  background:var(--navy2);
+  border-radius:12px;
 }
 .info{
-  margin-top:30px;
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-.info div{
-  background:white;
-  padding:17px 10px;
-  border-radius:12px;
+  margin:10px 15px 30px;
+  padding:25px 15px;
+  border:1px solid var(--gold);
+  border-radius:13px;
+  background:var(--navy2);
   text-align:center;
-  border:1px solid #e7eaf0;
 }
-.info strong{display:block;color:var(--navy);font-size:13px;margin-bottom:6px}
-.info span{color:var(--muted);font-size:11px}
-.cart-box{
-  display:none;
-  background:white;
-  border-radius:15px;
-  padding:18px;
-  margin-top:28px;
-  box-shadow:0 4px 16px #14243a12;
+.info h2{
+  color:var(--gold);
+  margin-bottom:12px;
 }
-.cart-box h2{color:var(--navy);margin-bottom:15px}
-.cart-item{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  padding:12px 0;
-  border-bottom:1px solid #eee;
+.info p{
+  color:var(--muted);
+  line-height:1.9;
   font-size:13px;
 }
-.qty{display:flex;align-items:center;gap:10px}
-.qty button{
-  width:28px;height:28px;border:0;
-  border-radius:7px;background:#e9edf3;font-weight:bold;
-}
-.total{
-  display:flex;
-  justify-content:space-between;
-  font-size:20px;
-  font-weight:bold;
-  color:var(--navy);
-  margin:18px 0;
-}
-.checkout label{
-  display:block;
-  font-size:12px;
-  font-weight:bold;
-  margin:13px 0 6px;
-  color:var(--navy);
-}
-.checkout input,.checkout textarea,.checkout select{
-  width:100%;
-  padding:12px;
-  border:1px solid #d9dfe8;
-  border-radius:9px;
-  font-size:14px;
-  background:white;
-}
-.checkout textarea{min-height:70px;resize:vertical}
-.finish{
-  width:100%;
-  margin-top:18px;
-  padding:15px;
-  border:0;
-  border-radius:10px;
-  background:#168b50;
-  color:white;
-  font-weight:bold;
-  font-size:15px;
-  cursor:pointer;
-}
-.empty{color:var(--muted);text-align:center;padding:20px;font-size:13px}
-
-/* INSTAGRAM FLUTUANTE */
-.instagram-float{
+.social{
   position:fixed;
-  right:18px;
-  bottom:22px;
-  width:57px;
-  height:57px;
+  right:16px;
+  width:53px;
+  height:53px;
   border-radius:50%;
-  background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
   display:flex;
-  align-items:center;
   justify-content:center;
-  box-shadow:0 4px 15px #0005;
-  z-index:9999;
-  transition:transform .2s;
+  align-items:center;
+  color:white;
   text-decoration:none;
+  font-size:25px;
+  box-shadow:0 4px 12px #0008;
+  z-index:20;
 }
-.instagram-float:hover{transform:scale(1.1)}
-.instagram-float svg{
-  width:31px;
-  height:31px;
-  fill:none;
-  stroke:white;
-  stroke-width:2;
+.instagram{
+  bottom:85px;
+  background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);
+}
+.whatsapp{
+  bottom:20px;
+  background:#20c969;
 }
 footer{
-  background:var(--navy);
-  color:white;
   text-align:center;
-  padding:28px 15px;
-  border-top:3px solid var(--gold);
+  padding:25px 15px;
+  background:#04101e;
+  border-top:1px solid #263d55;
 }
-footer strong{color:var(--gold2)}
-footer p{font-size:12px;margin-top:8px;color:#c7d2df}
-
-@media(max-width:650px){
-  .products{grid-template-columns:1fr 1fr;gap:10px}
-  .product img{height:135px}
-  .product-info{padding:11px}
-  .product h3{font-size:16px}
-  .product p{font-size:11px}
-  .price{font-size:19px}
-  .info{grid-template-columns:1fr}
-  .hero h2{font-size:25px}
+footer strong{color:var(--gold)}
+footer p{
+  color:var(--muted);
+  font-size:12px;
+  margin-top:8px;
 }
-@media(max-width:370px){
+@media(max-width:350px){
   .products{grid-template-columns:1fr}
-  .product img{height:190px}
 }
 </style>
 </head>
@@ -268,290 +194,93 @@ footer p{font-size:12px;margin-top:8px;color:#c7d2df}
 <body>
 
 <header>
-  <div class="top">
-    <div class="logo">
-      <div class="logo-icon">🦪</div>
-      <div>
-        <h1>O REI DAS OSTRAS</h1>
-        <small>QUALIDADE E SABOR</small>
-      </div>
-    </div>
-    <button class="cart-top" onclick="abrirCarrinho()">
-      🛒 <span id="cartCount">0</span>
-    </button>
-  </div>
-
-  <section class="hero">
-    <div class="tag">BEM-VINDO À NOSSA LOJA</div>
-    <h2>O sabor do mar na sua mesa</h2>
-    <p>
-      Escolha suas ostras favoritas e faça seu pedido
-      com praticidade.<br>
-      <strong>Qualidade em cada dúzia!</strong>
-    </p>
-  </section>
+  <div class="logo">🦪</div>
+  <h1>REI DAS OSTRAS</h1>
+  <p>SABOR DO MAR</p>
 </header>
 
-<main>
+<section class="hero">
+  <h2>O verdadeiro sabor do mar!</h2>
+  <p>Descubra uma seleção especial de ostras, mariscos e frutos do mar.</p>
+</section>
 
-  <section class="section-title">
-    <h2>🦪 Nosso Cardápio</h2>
-    <p>Escolha o tamanho e adicione ao seu carrinho.</p>
-  </section>
+<section class="services">
+  <div class="service">
+    <span>🛵</span>
+    <h3>ENTREGA</h3>
+    <p>Receba no conforto da sua casa</p>
+  </div>
 
-  <section class="products">
+  <div class="service">
+    <span>📍</span>
+    <h3>RETIRADA NO LOCAL</h3>
+    <p>Venha buscar seu pedido</p>
+  </div>
+</section>
 
-    <article class="product">
-      <img src="ostra-prato.jpg" alt="Ostras pequenas"
-           onerror="this.src='ostra-bandeja.jpg'">
+<section class="section">
+  <h2 class="section-title">Nosso Cardápio</h2>
+  <p class="section-subtitle">Conheça nossas delícias do mar</p>
+
+  <div class="products" id="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" alt="Ostras">
       <div class="product-info">
-        <h3>Ostra P</h3>
-        <p>Ostras tamanho pequeno. Venda por dúzia.</p>
-        <div class="price">R$ 15,00 <small>/ dúzia</small></div>
-        <button class="add" onclick="adicionar('Ostra P',15)">+ ADICIONAR</button>
+        <h3>Ostras</h3>
+        <p>O sabor especial do mar.</p>
       </div>
-    </article>
+    </div>
 
-    <article class="product">
-      <img src="ostra-bandeja.jpg" alt="Ostras médias"
-           onerror="this.src='ostra-prato.jpg'">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=600&q=80" alt="Camarão">
       <div class="product-info">
-        <h3>Ostra M</h3>
-        <p>Ostras tamanho médio. Venda por dúzia.</p>
-        <div class="price">R$ 20,00 <small>/ dúzia</small></div>
-        <button class="add" onclick="adicionar('Ostra M',20)">+ ADICIONAR</button>
+        <h3>Camarão</h3>
+        <p>Uma delícia para os amantes do mar.</p>
       </div>
-    </article>
+    </div>
 
-    <article class="product">
-      <img src="ostra-prato.jpg" alt="Ostras grandes"
-           onerror="this.src='ostra-bandeja.jpg'">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=600&q=80" alt="Mariscos">
       <div class="product-info">
-        <h3>Ostra G</h3>
-        <p>Ostras tamanho grande. Venda por dúzia.</p>
-        <div class="price">R$ 30,00 <small>/ dúzia</small></div>
-        <button class="add" onclick="adicionar('Ostra G',30)">+ ADICIONAR</button>
+        <h3>Mariscos</h3>
+        <p>Sabores especiais do litoral.</p>
       </div>
-    </article>
-
-  </section>
-
-  <section class="info">
-    <div>
-      <strong>🛵 DELIVERY</strong>
-      <span>Consulte disponibilidade e taxa.</span>
-    </div>
-    <div>
-      <strong>📍 RETIRADA</strong>
-      <span>Faça seu pedido antecipadamente.</span>
-    </div>
-    <div>
-      <strong>💬 ATENDIMENTO</strong>
-      <span>Confirme seu pedido pelo WhatsApp.</span>
-    </div>
-  </section>
-
-  <section class="cart-box" id="cartBox">
-    <h2>🛒 Seu carrinho</h2>
-    <div id="cartItems"></div>
-
-    <div class="total">
-      <span>Total</span>
-      <span id="total">R$ 0,00</span>
     </div>
 
-    <div class="checkout">
-      <h3 style="color:#07182e">Finalizar pedido</h3>
-
-      <label>Seu nome</label>
-      <input id="nome" placeholder="Digite seu nome">
-
-      <label>Forma de recebimento</label>
-      <select id="entrega" onchange="mostrarEndereco()">
-        <option value="Delivery">Delivery</option>
-        <option value="Retirada no local">Retirada no local</option>
-      </select>
-
-      <div id="enderecoArea">
-        <label>Endereço de entrega</label>
-        <input id="endereco" placeholder="Rua, número e bairro">
-        <label>Referência</label>
-        <input id="referencia" placeholder="Ponto de referência">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=600&q=80" alt="Frutos do mar">
+      <div class="product-info">
+        <h3>Frutos do mar</h3>
+        <p>Uma seleção especial para você.</p>
       </div>
-
-      <label>Observações</label>
-      <textarea id="observacoes" placeholder="Alguma informação sobre seu pedido?"></textarea>
-
-      <button class="finish" onclick="finalizarPedido()">
-        FINALIZAR PELO WHATSAPP
-      </button>
     </div>
-  </section>
+  </div>
+</section>
 
-</main>
+<section class="info">
+  <h2>🦪 REI DAS OSTRAS</h2>
+  <p>Especialidade em ostras e frutos do mar.</p>
+  <p>🛵 Entrega disponível</p>
+  <p>📍 Retirada no local</p>
+</section>
+
+<a class="social instagram"
+href="https://instagram.com/oreidasotras"
+target="_blank"
+rel="noopener"
+aria-label="Instagram">◎</a>
+
+<a class="social whatsapp"
+href="https://wa.me/5500000000000"
+target="_blank"
+rel="noopener"
+aria-label="WhatsApp">☏</a>
 
 <footer>
-  <strong>🦪 O REI DAS OSTRAS</strong>
-  <p>Obrigado por escolher nossa loja!</p>
+  <strong>REI DAS OSTRAS</strong>
+  <p>O melhor sabor vem do mar.</p>
   <p>© 2026 - Todos os direitos reservados.</p>
 </footer>
-
-<!-- BOTÃO INSTAGRAM -->
-<a class="instagram-float"
-   href="https://www.instagram.com/oreidasotras/"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Instagram O Rei das Ostras">
-  <svg viewBox="0 0 24 24">
-    <rect x="3" y="3" width="18" height="18" rx="5"/>
-    <circle cx="12" cy="12" r="4"/>
-    <circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/>
-  </svg>
-</a>
-
-<script>
-const WHATSAPP = "5598981887951";
-
-let carrinho = [];
-
-function dinheiro(valor){
-  return valor.toLocaleString("pt-BR",{
-    style:"currency",
-    currency:"BRL"
-  });
-}
-
-function adicionar(nome,preco){
-  const item=carrinho.find(p=>p.nome===nome);
-  if(item)item.quantidade++;
-  else carrinho.push({nome,preco,quantidade:1});
-
-  atualizarCarrinho();
-  document.getElementById("cartBox").style.display="block";
-}
-
-function alterar(nome,valor){
-  const item=carrinho.find(p=>p.nome===nome);
-  if(!item)return;
-
-  item.quantidade+=valor;
-
-  if(item.quantidade<=0){
-    carrinho=carrinho.filter(p=>p.nome!==nome);
-  }
-  atualizarCarrinho();
-}
-
-function atualizarCarrinho(){
-  const area=document.getElementById("cartItems");
-  let quantidade=0;
-  let soma=0;
-  area.innerHTML="";
-
-  if(carrinho.length===0){
-    area.innerHTML='<div class="empty">Seu carrinho está vazio.</div>';
-  }
-
-  carrinho.forEach(item=>{
-    quantidade+=item.quantidade;
-    soma+=item.preco*item.quantidade;
-
-    const div=document.createElement("div");
-    div.className="cart-item";
-
-    const nome=document.createElement("strong");
-    nome.textContent=item.nome;
-
-    const preco=document.createElement("span");
-    preco.textContent=dinheiro(item.preco*item.quantidade);
-
-    const controles=document.createElement("div");
-    controles.className="qty";
-
-    const menos=document.createElement("button");
-    menos.textContent="-";
-    menos.onclick=()=>alterar(item.nome,-1);
-
-    const qtd=document.createElement("span");
-    qtd.textContent=item.quantidade;
-
-    const mais=document.createElement("button");
-    mais.textContent="+";
-    mais.onclick=()=>alterar(item.nome,1);
-
-    controles.append(menos,qtd,mais);
-    div.append(nome,preco,controles);
-    area.appendChild(div);
-  });
-
-  document.getElementById("cartCount").textContent=quantidade;
-  document.getElementById("total").textContent=dinheiro(soma);
-}
-
-function abrirCarrinho(){
-  document.getElementById("cartBox").style.display="block";
-  document.getElementById("cartBox").scrollIntoView({behavior:"smooth"});
-}
-
-function mostrarEndereco(){
-  const entrega=document.getElementById("entrega").value;
-  document.getElementById("enderecoArea").style.display=
-    entrega==="Delivery"?"block":"none";
-}
-
-function finalizarPedido(){
-  if(carrinho.length===0){
-    alert("Adicione produtos ao carrinho primeiro.");
-    return;
-  }
-
-  const nome=document.getElementById("nome").value.trim();
-  const entrega=document.getElementById("entrega").value;
-  const endereco=document.getElementById("endereco").value.trim();
-  const referencia=document.getElementById("referencia").value.trim();
-  const observacoes=document.getElementById("observacoes").value.trim();
-
-  if(!nome){
-    alert("Digite seu nome.");
-    return;
-  }
-
-  if(entrega==="Delivery"&&!endereco){
-    alert("Digite seu endereço.");
-    return;
-  }
-
-  let total=0;
-  let mensagem="🦪 *NOVO PEDIDO - O REI DAS OSTRAS*\n\n";
-  mensagem+="👤 Cliente: "+nome+"\n\n*PRODUTOS:*\n";
-
-  carrinho.forEach(item=>{
-    const subtotal=item.preco*item.quantidade;
-    total+=subtotal;
-    mensagem+="• "+item.nome+" - "+item.quantidade+
-      " dúzia(s) - "+dinheiro(subtotal)+"\n";
-  });
-
-  mensagem+="\n💰 *TOTAL: "+dinheiro(total)+"*\n";
-  mensagem+="\n📦 Recebimento: "+entrega+"\n";
-
-  if(entrega==="Delivery"){
-    mensagem+="📍 Endereço: "+endereco+"\n";
-    if(referencia)mensagem+="Referência: "+referencia+"\n";
-  }
-
-  if(observacoes)mensagem+="\n📝 Observações: "+observacoes+"\n";
-
-  mensagem+="\nAguardo a confirmação do pedido!";
-
-  const url="https://wa.me/"+WHATSAPP+
-    "?text="+encodeURIComponent(mensagem);
-
-  window.open(url,"_blank");
-}
-
-atualizarCarrinho();
-</script>
 
 </body>
 </html>
